@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HttpLibrary/HttpLibrary.csproj" Id="e362319e-ac10-4a70-bac4-8b0f7744d291" />
+  <Project Path="MyHttpReusableLibrary_CSharp.csproj" />
+</Solution>
